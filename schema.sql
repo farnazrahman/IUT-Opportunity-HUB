@@ -6,7 +6,7 @@ CREATE TABLE IF NOT EXISTS users(
     password_hash VARCHAR(255) NOT NULL,
     role VARCHAR(20) NOT NULL CHECK (role IN ('STUDENT','ALUMNI','FACULTY')),
     skills TEXT DEFAULT '',
-    degrees TEXT DEFAULT '',
+    degrees TEXT DEFAULT ''
 );
 
 CREATE TABLE IF NOT EXISTS student_profiles(
